@@ -197,4 +197,7 @@ Thumbs.db
 
 # Cache directories
 .cache/
-cache/ 
+cache/
+
+# Website Architecture (separate repo)
+Website_Architecture/ 
